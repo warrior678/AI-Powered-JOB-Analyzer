@@ -3,6 +3,31 @@ I built an end-to-end AI-powered job analyzer that performs role-based resume ev
 AI Powered Job Analyzer
 
 An end-to-end AI-inspired Resume & Job Description Analyzer that evaluates resume suitability for different roles using ATS-style logic, role-based skill weighting, and personalized learning recommendations, with a downloadable ATS Evaluation Report (PDF).
+AI-Powered Job & Resume Analyzer  
+An end‑to‑end ATS-inspired system that evaluates resumes against job descriptions, computes Skill Match % and ATS Score, identifies missing skills, and generates a downloadable PDF ATS report. 
+Features 
+* Resume PDF Parsing  
+* Role-based analysis (DA / BA / AI‑ML)  
+* Skill Match % and ATS Score (0–100)  
+* Matched vs Missing Skill breakdown  
+* Personalized learning recommendations  
+* Downloadable PDF report  
+* Modular, AI-ready architecture
+Tech Stack
+Python  
+Streamlit  
+PyPDF  
+ReportLab  
+Rule-based NLP & heuristics
+
+ How it works 
+ Skill Extraction → Role-based Weighting → ATS Scoring → Learning Recommendations → PDF Report Generation 
+ I have explain it and elaborate the working in next points also with a proper explaination.
+[17:26, 2/11/2026] Tutedude: Use Cases  
+Resume optimization, job prep, career transition, ATS simulation, project portfolio
+[17:26, 2/11/2026] Tutedude: Future Enhancements  
+LLM integration, visualization dashboards, JD trend analysis, cloud deployment
+ 
 
 📌 Project Overview
 
